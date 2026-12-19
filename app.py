@@ -5,7 +5,7 @@ st.set_page_config(page_title="myapp_llm",layout="centered")
 
 st.title("AI Interview Assistent")
 
-st.caption("Launched by Sharanya NR")
+st.caption("Launched by Ranjitha P")
 
 st.caption("This application generates Questions and answers for interviews")
 
@@ -41,4 +41,6 @@ if st.button("Generate"):
   st.write(response.choices[0].message.content)
  
 st.caption("Powered by Github and Streamlit")
+
+
 
