@@ -15,9 +15,39 @@ page = st.sidebar.radio(
 )
 
 if page == "🏠 Page Info":
-    st.title("Page Info")
-    st.write("AI Interview Assistant")
-    st.write("This application generates interview questions and answers using AI.")
+    st.title("AI Interview Assistant")
+
+    st.subheader("About This Application")
+
+    st.write("""
+    AI Interview Assistant is an AI-powered web application
+    designed to help students and job seekers prepare for
+    technical interviews.
+
+    This application generates frequently asked interview
+    questions along with their answers based on the selected
+    job role and difficulty level.
+
+    ### Features:
+    - Supports multiple technical job roles.
+    - Provides Beginner, Intermediate and Advanced levels.
+    - Generates interview questions and answers.
+    - Allows users to select the number of questions.
+    - Uses different AI models to generate responses.
+
+    ### Technologies Used:
+    - Python
+    - Streamlit
+    - Groq API
+    - Large Language Models (LLM)
+
+    ### Objective:
+    To help students improve their technical knowledge,
+    build confidence and prepare effectively for job interviews.
+
+    ### Developed By:
+    Ranjitha P
+    """)
 
 elif page == "👤 Profile":
     st.title("Student Profile")
