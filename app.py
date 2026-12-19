@@ -24,7 +24,7 @@ elif page == "👤 Profile":
     st.write("Name: Ranjitha P")
     st.write("Technical Skill: python,java,html,etc")
     st.write("Language:english,kannada")       
-    st.write("USN: 1SV25AI402"
+    st.write("USN: 1SV25AI402")
     st.write("Project: AI Interview Assistant")
 
 
