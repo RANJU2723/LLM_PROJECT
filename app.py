@@ -1,42 +1,42 @@
 import streamlit as st
-from  groq import Groq 
+from groq import Groq
 
-st.set_page_config(page_title = "myapp_llm" , layout ="centered")
+st.set_page_config(page_title="myapp_llm",layout="centered")
 
-st.title("AI Interview Assistant")
+st.title("AI Interview Assistent")
 
-st.caption("Launched by Ranjitha P")
+st.caption("Launched by Sharanya NR")
 
-st.caption("This apllication generates Questions and answers for interviews")
-role =st.selectbox("Job role", ["Python Developer","ML Developer", "Data Analyst","Software Engineer","DevOps Engineer","Network Engineer"])
-difficulty =st.selectbox("Difficulty",["Beginer","Intermediate","Advanced"])
+st.caption("This application generates Questions and answers for interviews")
 
-model =st.selectbox("Model",["qwen/qwen3.8-27b","openai/gpt-oss-20b","openai/gpt-oss-120b"])
+role=st.selectbox("Job role",["Python developer","ML developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
 
-key =st.secrets['GROQ_API_KEY']
+Difficulty=st.selectbox("Difficulty",["Beginner","Intermediate","Advanced"])
 
-prompt ="Give 5 Frequently asked Interview Questions with Answers for the job role"+role+"with"+"difficulty level"
+mymodel=st.selectbox("Model",["qwen/qwen3.8-27b","openai/gpt-oss-120b","openai/gpt-oss-20b"])
 
-client = Groq(api_key=key)
+key=st.secrets['GROQ_API_KEY']
+
+prompt="Give 5 Frequently asked Interview Questions with Answers for the job role " + role + " with " + Difficulty + "Difficulty level"
+
+client=Groq(api_key=key)
 
 if st.button("Generate"):
-  response = client.chat.completions.create(
-    model =model,
-    messages =[
+  response=client.chat.completions.create(
+    model=mymodel,
+    messages=[
       {
         "role":"system",
-        "content":"You are an expert and experienced Technical Interviever"
+        "content":"You are an expert and experiecnced Technical interviewer"
       },
       {
         "role":"user",
         "content":prompt
       }],
-    temperature = 0.3
+    temperature=0.3
   )
+
   st.write(response.choices[0].message.content)
-  st.caption("Powered by GitHub and streamlit")
-
-
-
-
+ 
+st.caption("Powered by Github and Streamlit")
 
