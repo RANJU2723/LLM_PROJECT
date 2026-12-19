@@ -21,7 +21,7 @@ client = Groq(api_key=key)
 
 if st.button("Generate"):
   response = client.chat.completions.create(
-    model = model,
+    model =mymodel,
     messages =[
       {
         "role":"system",
