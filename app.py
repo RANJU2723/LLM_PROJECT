@@ -59,7 +59,7 @@ elif page == "👤 Profile":
     st.write("Department: Artificial Intelligence and Machine Learning")
     st.write("College: Shridevi Institute of Engineering")
     st.write("Year: 3rd Year")
-    st.write("CGPA: Your CGPA")
+    st.write("CGPA: 8.63")
     st.write("Project: AI Interview Assistant")
 
 
