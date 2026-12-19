@@ -56,6 +56,11 @@ elif page == "👤 Profile":
     st.write("Language:english,kannada")       
     st.write("USN: 1SV25AI402")
     st.write("Project: AI Interview Assistant")
+    st.write("Department: Artificial Intelligence and Machine Learning")
+    st.write("College: Shridevi Institute of Engineering")
+    st.write("Year: 3rd Year")
+    st.write("CGPA: Your CGPA")
+    st.write("Project: AI Interview Assistant")
 
 
 st.caption("This application generates Questions and answers for interviews")
