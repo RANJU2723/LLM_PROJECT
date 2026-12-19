@@ -28,8 +28,8 @@ if st.button("Generate"):
         "content":"You are an expert and experienced Technical Interviever"
       },
       {
-        "role":"user"
-        "content":"prompt"
+        "role":"user",
+        "content":prompt
       }],
     temperature = 0.3
   )
