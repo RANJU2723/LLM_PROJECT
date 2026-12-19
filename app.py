@@ -22,7 +22,7 @@ if page == "🏠 Page Info":
 elif page == "👤 Profile":
     st.title("Student Profile")
     st.write("Name: Ranjitha P")
-    st.write("Technical Skill: python,java,html,etc)
+    st.write("Technical Skill: python,java,html,etc")
     st.write("Language:english,kannada")       
     st.write("USN: 1SV25AI402"
     st.write("Project: AI Interview Assistant")
