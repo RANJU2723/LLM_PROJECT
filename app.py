@@ -24,23 +24,6 @@ elif page == "👤 Profile":
     st.write("Name: Ranjitha P")
     st.write("Project: AI Interview Assistant")
 
-st.sidebar.title("Navigation")
-
-page = st.sidebar.radio(
-    "Select Page",
-    ["Page Info", "Profile"]
-)
-
-if page == "Page Info":
-    st.title("Page Information")
-    st.write("This is an AI Interview Assistant application.")
-    st.write("It generates interview questions and answers.")
-
-elif page == "Profile":
-    st.title("Student Profile")
-    st.write("Name: Ranjitha P")
-    st.write("Project: AI Interview Assistant")
-    st.write("Technology: Python, Streamlit, Groq API")
 
 st.caption("This application generates Questions and answers for interviews")
 
