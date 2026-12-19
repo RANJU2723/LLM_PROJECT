@@ -7,6 +7,23 @@ st.title("AI Interview Assistent")
 
 st.caption("Launched by Ranjitha P")
 
+st.sidebar.title("Menu")
+
+page = st.sidebar.radio(
+    "Choose Page",
+    ["🏠 Page Info", "👤 Profile"]
+)
+
+if page == "🏠 Page Info":
+    st.title("Page Info")
+    st.write("AI Interview Assistant")
+    st.write("This application generates interview questions and answers using AI.")
+
+elif page == "👤 Profile":
+    st.title("Student Profile")
+    st.write("Name: Ranjitha P")
+    st.write("Project: AI Interview Assistant")
+
 st.sidebar.title("Navigation")
 
 page = st.sidebar.radio(
