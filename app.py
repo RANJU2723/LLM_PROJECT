@@ -9,5 +9,7 @@ st.caption("Launched by Ranjitha P")
 
 st.caption("This apllication generates Questions and answers for interviews")
 role =st.selectbox("Job role", ["Python Developer","ML Developer", "Data Analyst","Software Engineer","DevOps Engineer","Network Engineer"])
-role =st.selectbox("Difficulty",["Beginer","Advanced","Intermediate"])
+role =st.selectbox("Difficulty",["Beginer","Intermediate","Advanced"])
+
+
 
